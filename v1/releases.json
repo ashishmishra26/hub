@@ -1,0 +1,57 @@
+{
+ "channels": {
+  "stable": {
+   "version": "1.13.0",
+   "commit": "de97a6047c6e84986e73f69683fdf78aff6e832d",
+   "runtime_min": 1,
+   "notes": "",
+   "published_at": "2026-12-03T09:00:17Z",
+   "layer": {
+    "url": "/v1/layer/code-1.13.0-open.tar.gz",
+    "sha256": "af50b338ec55af0794178fe32a3874c7788ca91f5d4d0e5371f3619b12b79fa3",
+    "size": 16920068
+   }
+  }
+ },
+ "runtime": {
+  "current": 2,
+  "shells": {
+   "linux-arm64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-linux-arm64.tar.gz",
+    "sha256": "f236dd3a6b24a172b8b2f7ee93fd1b4f89d7f94e18f6f27058a8edecd4fe3839",
+    "size": 194755790,
+    "runtime": 2
+   },
+   "linux-x64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-linux-x64.tar.gz",
+    "sha256": "2dc2846e49daf60234017e4123f767e7eda5af4579498154f8f9e7a8396d68db",
+    "size": 210375146,
+    "runtime": 2
+   },
+   "mac-arm64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-mac-arm64.tar.gz",
+    "sha256": "800a3d84e0bedc63f0ac0024789797fd7de75cf4421624290cca52279f6834a5",
+    "size": 200712855,
+    "runtime": 2
+   },
+   "mac-x64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-mac-x64.tar.gz",
+    "sha256": "2f10735e4d0d57eb101c181bb5e96c3fbce429695490187898f401020f9814c1",
+    "size": 208639215,
+    "runtime": 2
+   },
+   "windows-arm64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-windows-arm64.tar.gz",
+    "sha256": "42698ef9aede347101153df665d9521d1a8c368818b6333384e7f2d03cc88f92",
+    "size": 289574567,
+    "runtime": 2
+   },
+   "windows-x64": {
+    "url": "https://github.com/icons8/hub/releases/download/v1.13.0/agents-hub-v1.13.0-open-windows-x64.tar.gz",
+    "sha256": "cf46ecf68a8029983fb5d80cd602dd3f08bcbfb111f76f022a5b43c601c541a6",
+    "size": 274172121,
+    "runtime": 2
+   }
+  }
+ }
+}
