@@ -4835,7 +4835,7 @@ class PageInChrome(test_web.WebTest):
                  "x.textContent.startsWith(%s)); if (!b) return 0; b.click(); return 1; })()")
         got = self.page({"local": {"hub.settingsTab": "modules"}}, {"go": f"http://127.0.0.1:{self.port}/#/settings"},
                         {"until": "!!document.querySelector('.voice-local')", "ms": 8000},
-                        {"eval": "document.querySelector('.voice-local').closest('details').open = true, 1"},   # voice on: folded
+                        {"eval": "(() => { for (let d = document.querySelector('.voice-local')?.closest('details'); d; d = d.parentElement?.closest('details')) d.open = true; return 1; })()"},   # voice on: its setup and its row are folded
                         {"until": f"{sec}.includes('in use')", "ms": 8000}, {"eval": row},
                         {"until": f"{sec}.includes('Downloading the model: 112 of 270 MB')", "ms": 8000}, {"eval": sec},
                         *([{"shot": os.path.join(shots, "voice-switch.png")}] if shots else []),
@@ -15875,7 +15875,7 @@ class PageInChrome(test_web.WebTest):
         got = self.page({"eval": "[location.hash, document.querySelector('[data-settings-tab][aria-selected=true]').textContent]"})[-1]["eval"]
         self.assertEqual(got, ["#/settings/x%3Asidebar", "Sidebar"])
         got = self.page({"eval": "(() => {const i = document.createElement('input');"
-                                 "document.querySelector('main .feed .settings-main').append(i); i.focus();"
+                                 "document.querySelector('main .feed .set-page').append(i); i.focus();"
                                  "return window.__viewsHub.openSettings('about');})()"},
                         {"eval": "document.querySelector('[data-settings-tab][aria-selected=true]').textContent"})
         self.assertTrue(got[0]["eval"])
