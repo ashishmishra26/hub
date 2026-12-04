@@ -3117,6 +3117,10 @@ html.th-clean .plugin-menu > summary { color: var(--c-t2); }
 }
 html.th-clean .set-page .theme-row, html.th-clean .set-page .theme-row[aria-pressed="true"] { border-radius: 0; }
 
+/* the "…" button of a row has no chevron of the folds' rule, and stays 24 wide */
+html.th-clean .set-page .sp-menu > summary { width: 24px; gap: 0; }
+html.th-clean .settings-groups .sp-menu > summary::after, html.th-clean .set-page .sp-menu > summary::after { content: none; }
+
 /* ---- "Chat avatars" ("Look" setting, on by default; clean.js rowFaces): the row type is data-clean-k (agent / exec / other / dir / hub).
    Two sizes, by level, not by type: the first level ("Hub", specialists, directions) and the second (executors under a parent, inside
    .forks). Compact list: 16 and 12; detailed: 32 and 24, centered on the two lines. A session shows its character (--clean-face,
